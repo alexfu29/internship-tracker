@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-02T21:00:22.007Z",
+  "updated": "2026-12-02T21:00:42.797Z",
   "contacts": {
     "msgrf9ch-0mgzqu": {
       "name": "Brannon McBride",
@@ -7616,12 +7616,12 @@
       "meetingOn": null,
       "closed": false,
       "deleted": false,
-      "updated": "2026-11-20T03:34:59.292Z",
+      "updated": "2026-12-02T21:00:42.797Z",
       "coldEmailed": false,
       "connected": false,
       "outcome": "",
       "workspace": "",
-      "priority": 1,
+      "priority": 2,
       "outcomes": []
     },
     "1a1f5c657c1-a1c8db": {
