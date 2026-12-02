@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-02T21:39:52.125Z",
+  "updated": "2026-12-02T21:40:23.573Z",
   "contacts": {
     "msgrf9ch-0mgzqu": {
       "name": "Brannon McBride",
@@ -5558,7 +5558,7 @@
       "applied": true,
       "coldEmailed": false,
       "connected": false,
-      "outcome": "",
+      "outcome": "denied",
       "role": "Summer 2027 Internship - Mechanical Engineer (R573345)",
       "date": "2026-09-12",
       "link": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers?q=intern",
@@ -5569,9 +5569,11 @@
       "closed": false,
       "deleted": false,
       "workspace": "",
-      "updated": "2026-11-19T21:54:47.607Z",
+      "updated": "2026-12-02T21:40:23.573Z",
       "priority": 1,
-      "outcomes": []
+      "outcomes": [
+        "denied"
+      ]
     },
     "mtyz3cud-jue92u": {
       "company": "Curtiss-Wright",
