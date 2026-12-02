@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-24T15:37:49.301Z",
+  "updated": "2026-12-02T21:00:22.007Z",
   "contacts": {
     "msgrf9ch-0mgzqu": {
       "name": "Brannon McBride",
@@ -7586,7 +7586,7 @@
     },
     "1a1f5c657c1-zzx09r": {
       "company": "Analog Devices",
-      "applied": false,
+      "applied": true,
       "role": "Biomedical Engineering Intern (R267570) - Wilmington MA",
       "date": "2026-11-19",
       "link": "https://analogdevices.wd1.myworkdayjobs.com/External",
@@ -7596,12 +7596,13 @@
       "meetingOn": null,
       "closed": false,
       "deleted": false,
-      "updated": "2026-11-19T21:46:18.000Z",
+      "updated": "2026-12-02T21:00:22.007Z",
       "coldEmailed": false,
       "connected": false,
       "outcome": "",
       "workspace": "",
-      "priority": 1
+      "priority": 1,
+      "outcomes": []
     },
     "1a1f5c657c1-knupnf": {
       "company": "Vertex Pharmaceuticals",
