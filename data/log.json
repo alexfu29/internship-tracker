@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-02T21:17:17.690Z",
+  "updated": "2026-12-02T21:39:52.125Z",
   "contacts": {
     "msgrf9ch-0mgzqu": {
       "name": "Brannon McBride",
@@ -5985,14 +5985,14 @@
     },
     "muoo539x-gs1d7o": {
       "company": "JHU APL",
-      "priority": 2,
-      "applied": false,
+      "priority": 1,
+      "applied": true,
       "coldEmailed": false,
       "connected": false,
       "outcome": "",
-      "role": "2027 Internships - Laurel MD, $22.60-47.95/hr, rolling",
+      "role": "human machine engineering",
       "date": "2026-09-30",
-      "link": "https://careers.jhuapl.edu/",
+      "link": "https://studentcareers-jhuapl.icims.com/jobs/59782/2027-internship---human-machine-engineering/job?mode=submit_apply",
       "note": "",
       "responded": false,
       "respondedOn": null,
@@ -6000,7 +6000,8 @@
       "closed": false,
       "deleted": false,
       "workspace": "",
-      "updated": "2026-11-19T21:46:18.000Z"
+      "updated": "2026-12-02T21:39:52.125Z",
+      "outcomes": []
     },
     "muoo594w-hwo863": {
       "company": "LabCorp",
