@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-09T21:50:02.493Z",
+  "updated": "2026-12-09T21:50:33.908Z",
   "contacts": {
     "msgrf9ch-0mgzqu": {
       "name": "Brannon McBride",
@@ -4589,8 +4589,15 @@
       "closed": false,
       "deleted": false,
       "workspace": "",
-      "updated": "2026-11-20T21:58:56.855Z",
-      "connected": true
+      "updated": "2026-12-09T21:50:33.908Z",
+      "connected": true,
+      "meetings": [
+        {
+          "id": "mxgnw3u6-vpr95m",
+          "date": "2026-12-05",
+          "note": "saw at bpoktpdsp formal!"
+        }
+      ]
     },
     "mxgnviwx-ws5c9u": {
       "name": "Sean Morl",
