@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-02T21:40:23.573Z",
+  "updated": "2026-12-09T21:50:02.493Z",
   "contacts": {
     "msgrf9ch-0mgzqu": {
       "name": "Brannon McBride",
@@ -4591,6 +4591,27 @@
       "workspace": "",
       "updated": "2026-11-20T21:58:56.855Z",
       "connected": true
+    },
+    "mxgnviwx-ws5c9u": {
+      "name": "Sean Morl",
+      "company": "",
+      "role": "",
+      "channel": "LinkedIn",
+      "email": "",
+      "date": "2026-12-09",
+      "note": "",
+      "responded": true,
+      "respondedOn": "2026-12-09",
+      "meetingOn": null,
+      "nudgedOn": [],
+      "closed": false,
+      "deleted": false,
+      "workspace": "",
+      "updated": "2026-12-09T21:50:02.493Z",
+      "connected": true,
+      "inviteAcceptedOn": "2026-12-09",
+      "withdrawnOn": null,
+      "starred": true
     }
   },
   "apps": {
