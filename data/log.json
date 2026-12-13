@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-09T21:50:33.908Z",
+  "updated": "2026-12-13T22:55:03.095Z",
   "contacts": {
     "msgrf9ch-0mgzqu": {
       "name": "Brannon McBride",
@@ -4609,16 +4609,23 @@
       "note": "",
       "responded": true,
       "respondedOn": "2026-12-09",
-      "meetingOn": null,
+      "meetingOn": "2026-12-14",
       "nudgedOn": [],
       "closed": false,
       "deleted": false,
       "workspace": "",
-      "updated": "2026-12-09T21:50:02.493Z",
+      "updated": "2026-12-13T22:55:03.095Z",
       "connected": true,
       "inviteAcceptedOn": "2026-12-09",
       "withdrawnOn": null,
-      "starred": true
+      "starred": true,
+      "meetings": [
+        {
+          "id": "mxmfyl64-j15e1q",
+          "date": "2026-12-14",
+          "note": "What should I talk about with him?\n\n"
+        }
+      ]
     }
   },
   "apps": {
