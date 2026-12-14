@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-14T01:10:09.906Z",
+  "updated": "2026-12-14T01:35:17.735Z",
   "contacts": {
     "msgrf9ch-0mgzqu": {
       "name": "Brannon McBride",
@@ -7800,6 +7800,26 @@
       "deleted": false,
       "workspace": "",
       "updated": "2026-12-02T21:17:17.690Z"
+    },
+    "mxmlox5z-a1a6uc": {
+      "company": "ICU Medical",
+      "priority": 1,
+      "applied": true,
+      "coldEmailed": false,
+      "connected": false,
+      "outcome": "",
+      "outcomes": [],
+      "role": "",
+      "date": "2026-12-13",
+      "link": "https://eduu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/my-profile",
+      "note": "",
+      "responded": false,
+      "respondedOn": null,
+      "meetingOn": null,
+      "closed": false,
+      "deleted": false,
+      "workspace": "",
+      "updated": "2026-12-14T01:35:17.735Z"
     }
   }
 }
