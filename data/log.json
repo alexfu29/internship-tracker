@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-14T01:35:17.735Z",
+  "updated": "2026-12-14T01:35:32.603Z",
   "contacts": {
     "msgrf9ch-0mgzqu": {
       "name": "Brannon McBride",
@@ -7820,6 +7820,26 @@
       "deleted": false,
       "workspace": "",
       "updated": "2026-12-14T01:35:17.735Z"
+    },
+    "mxmlp6p7-fcf17g": {
+      "company": "NeuroBionics",
+      "priority": 1,
+      "applied": true,
+      "coldEmailed": false,
+      "connected": false,
+      "outcome": "",
+      "outcomes": [],
+      "role": "",
+      "date": "2026-12-13",
+      "link": "",
+      "note": "",
+      "responded": false,
+      "respondedOn": null,
+      "meetingOn": null,
+      "closed": false,
+      "deleted": false,
+      "workspace": "",
+      "updated": "2026-12-14T01:35:32.603Z"
     }
   }
 }
