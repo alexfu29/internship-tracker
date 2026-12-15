@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15T01:53:50.450Z",
+  "updated": "2026-12-15T21:10:21.400Z",
   "contacts": {
     "msgrf9ch-0mgzqu": {
       "name": "Brannon McBride",
@@ -7840,6 +7840,26 @@
       "deleted": false,
       "workspace": "",
       "updated": "2026-12-14T01:35:32.603Z"
+    },
+    "mxp73tnb-3fz8kv": {
+      "company": "Vantage",
+      "priority": 1,
+      "applied": true,
+      "coldEmailed": false,
+      "connected": false,
+      "outcome": "",
+      "outcomes": [],
+      "role": "",
+      "date": "2026-12-15",
+      "link": "handshake",
+      "note": "",
+      "responded": false,
+      "respondedOn": null,
+      "meetingOn": null,
+      "closed": false,
+      "deleted": false,
+      "workspace": "",
+      "updated": "2026-12-15T21:10:21.400Z"
     }
   }
 }
