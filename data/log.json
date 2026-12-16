@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15T21:10:21.400Z",
+  "updated": "2026-12-16T15:14:54.006Z",
   "contacts": {
     "msgrf9ch-0mgzqu": {
       "name": "Brannon McBride",
@@ -7860,6 +7860,26 @@
       "deleted": false,
       "workspace": "",
       "updated": "2026-12-15T21:10:21.400Z"
+    },
+    "mxp7yqmz-baais7": {
+      "company": "Bio-Techne",
+      "priority": 1,
+      "applied": true,
+      "coldEmailed": false,
+      "connected": false,
+      "outcome": "",
+      "outcomes": [],
+      "role": "",
+      "date": "2026-12-15",
+      "link": "https://biotechne.wd5.myworkdayjobs.com/en-US/Biotechne/jobTasks/completed/application?source=LinkedIn",
+      "note": "",
+      "responded": false,
+      "respondedOn": null,
+      "meetingOn": null,
+      "closed": false,
+      "deleted": false,
+      "workspace": "",
+      "updated": "2026-12-15T21:34:24.080Z"
     }
   }
 }
