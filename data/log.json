@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-16T15:14:54.006Z",
+  "updated": "2026-12-17T04:41:39.161Z",
   "contacts": {
     "msgrf9ch-0mgzqu": {
       "name": "Brannon McBride",
@@ -7880,6 +7880,46 @@
       "deleted": false,
       "workspace": "",
       "updated": "2026-12-15T21:34:24.080Z"
+    },
+    "mxr2nzan-s5h8f5": {
+      "company": "Hatch",
+      "priority": 1,
+      "applied": true,
+      "coldEmailed": false,
+      "connected": false,
+      "outcome": "",
+      "outcomes": [],
+      "role": "",
+      "date": "2026-12-16",
+      "link": "https://job-boards.greenhouse.io/hatchinternships/jobs/4728672006/confirmation?gh_src=yksy52fk6us",
+      "note": "",
+      "responded": false,
+      "respondedOn": null,
+      "meetingOn": null,
+      "closed": false,
+      "deleted": false,
+      "workspace": "",
+      "updated": "2026-12-17T04:41:32.015Z"
+    },
+    "mxr2o4t5-70da2v": {
+      "company": "Red Oak",
+      "priority": 1,
+      "applied": true,
+      "coldEmailed": false,
+      "connected": false,
+      "outcome": "",
+      "outcomes": [],
+      "role": "",
+      "date": "2026-12-16",
+      "link": "",
+      "note": "",
+      "responded": false,
+      "respondedOn": null,
+      "meetingOn": null,
+      "closed": false,
+      "deleted": false,
+      "workspace": "",
+      "updated": "2026-12-17T04:41:39.161Z"
     }
   }
 }
