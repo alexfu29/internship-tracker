@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17T04:41:39.161Z",
+  "updated": "2026-12-26T16:20:29.369Z",
   "contacts": {
     "msgrf9ch-0mgzqu": {
       "name": "Brannon McBride",
@@ -7920,6 +7920,26 @@
       "deleted": false,
       "workspace": "",
       "updated": "2026-12-17T04:41:39.161Z"
+    },
+    "my4mlid5-wqmlxc": {
+      "company": "GE Vernova",
+      "priority": 2,
+      "applied": true,
+      "coldEmailed": false,
+      "connected": false,
+      "outcome": "",
+      "outcomes": [],
+      "role": "",
+      "date": "2026-12-26",
+      "link": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/jobTasks/completed/application",
+      "note": "",
+      "responded": false,
+      "respondedOn": null,
+      "meetingOn": null,
+      "closed": false,
+      "deleted": false,
+      "workspace": "",
+      "updated": "2026-12-26T16:20:29.369Z"
     }
   }
 }
